@@ -1,0 +1,33 @@
+{
+    "analysis": {
+        "size_threshold_percentage": 15.0,
+        "size_warning_threshold_percentage": 12.0,
+        "forbidden_patterns": [
+            "*.log",
+            "*.tmp",
+            "*.temp",
+            ".idea/",
+            ".vscode/",
+            ".git/",
+            "__pycache__/",
+            "*.pyc",
+            "*.pyo",
+            ".DS_Store",
+            "Thumbs.db",
+            "*.swp",
+            "*.swo",
+            "*~"
+        ],
+        "temp_dir": "./temp/cmc_extract",
+        "cleanup_temp_files": true,
+        "verbose": false,
+        "max_listed_files": 50
+    },
+    "mcp": {
+        "server_name": "CMC软件包分析代理",
+        "server_version": "1.0.0",
+        "enable_analyze_tool": true,
+        "enable_compare_tool": true,
+        "enable_extract_tool": true
+    }
+}

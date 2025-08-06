@@ -1,0 +1,48 @@
+[project]
+name = "cmc-inspect"
+version = "0.1.0"
+description = "CMC软件包分析代理 - 基于FastMCP的MCP服务器，用于CI/CD质量门禁"
+readme = "README.md"
+authors = [
+    { name = "SillyDog5254", email = "ruyileng26@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "fastmcp>=2.11.1",
+    "pathlib2>=2.3.7.post1",
+    "pydantic>=2.11.7",
+    "typing-extensions>=4.14.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "pytest-asyncio>=0.21.0",
+    "black>=23.0.0",
+    "ruff>=0.1.0",
+    "mypy>=1.7.0",
+]
+
+[project.scripts]
+cmc-inspect = "cmc_inspect.cli:cli_main"
+cmc-inspect-server = "cmc_inspect.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.black]
+line-length = 88
+target-version = ['py313']
+
+[tool.ruff]
+target-version = "py313"
+line-length = 88
+select = ["E", "F", "I", "N", "W"]
+
+[tool.mypy]
+python_version = "3.13"
+strict = true
+ignore_missing_imports = true
+
+
